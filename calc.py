@@ -15,7 +15,10 @@ def divide(a, b):
         return "Cannot divide by zero"
     return a / b
 
-
+def modulus(a, b):
+    if b == 0:
+        return "Cannot perform modulus by zero"
+    return a % b
 print("Calculator")
 
 a = float(input("Enter first number: "))
@@ -25,3 +28,4 @@ print("Addition:", add(a, b))
 print("Subtraction:", subtract(a, b))
 print("Multiplication:", multiply(a, b))
 print("Division:", divide(a, b))
+print("Modulus: ", modulus(a, b))
