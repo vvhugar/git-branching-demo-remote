@@ -15,7 +15,9 @@ def divide(a, b):
         return "Cannot divide by zero"
     return a / b
 
-
+def square(a):
+    return a ** 2
+    # Added square function that returns the square of a number
 print("Calculator")
 
 a = float(input("Enter first number: "))
@@ -25,3 +27,4 @@ print("Addition:", add(a, b))
 print("Subtraction:", subtract(a, b))
 print("Multiplication:", multiply(a, b))
 print("Division:", divide(a, b))
+print("Square: ", square(a))
