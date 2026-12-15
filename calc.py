@@ -17,6 +17,7 @@ def divide(a, b):
 
 def square(a):
     return a ** 2
+    # Added square function that returns the square of a number
 print("Calculator")
 
 a = float(input("Enter first number: "))
