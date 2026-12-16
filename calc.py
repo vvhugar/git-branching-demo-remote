@@ -19,6 +19,7 @@ def square(a):
     return a ** 2
     # Added square function that returns the square of a number
 
+#Added absolute function that returns the absolute value of a number
 def absolute(a):
     return abs(a)
 
