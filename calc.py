@@ -21,7 +21,7 @@ def square(a):
 
 def power(a, b):
     return a ** b
-# added power root function
+# added power function
 
 #Added absolute function that returns the absolute value of a number
 def absolute(a):
