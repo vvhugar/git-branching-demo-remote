@@ -18,6 +18,10 @@ def divide(a, b):
 def square(a):
     return a ** 2
     # Added square function that returns the square of a number
+
+def absolute(a):
+    return abs(a)
+
 print("Calculator")
 
 a = float(input("Enter first number: "))
@@ -28,3 +32,4 @@ print("Subtraction:", subtract(a, b))
 print("Multiplication:", multiply(a, b))
 print("Division:", divide(a, b))
 print("Square: ", square(a))
+print("Absolute:", absolute(a))
