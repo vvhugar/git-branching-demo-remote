@@ -23,6 +23,10 @@ def square(a):
 def absolute(a):
     return abs(a)
 
+def modulus(a, b):
+    if b == 0:
+        return "Cannot perform modulus by zero"
+    return a % b
 print("Calculator")
 
 a = float(input("Enter first number: "))
@@ -34,3 +38,4 @@ print("Multiplication:", multiply(a, b))
 print("Division:", divide(a, b))
 print("Square: ", square(a))
 print("Absolute:", absolute(a))
+print("Modulus: ", modulus(a, b))
